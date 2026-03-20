@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="Product.cs" />
+    <File Path="ProductManager.cs" />
+  </Folder>
+  <Project Path="week12/week12.csproj" />
+</Solution>
